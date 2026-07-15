@@ -1,3 +1,13 @@
+import { BestSelling } from "../components/common/BestSelling";
+import { CustomerInformation } from "../components/common/CustomerInformation";
+import { HeroBanners } from "../sliders/HeroBanners";
+
 export const HomePage = () => {
-  return <div>HomePage</div>;
+  return (
+    <>
+      <HeroBanners />
+      <CustomerInformation />
+      <BestSelling />
+    </>
+  );
 };
