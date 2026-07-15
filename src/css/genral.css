@@ -122,6 +122,73 @@
   background-color: var(--color-white);
   color: var(--color-primary);
 }
+.categoriesNav {
+  position: relative;
+  width: 250px;
+  height: 100%;
+}
+.categoryBtn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  cursor: pointer;
+  background-color: var(--color-primary-hover);
+  color: var(--color-white);
+  padding: 15px 20px;
+  align-items: center;
+  transition: var(--transition);
+}
+.categoryBtn.active {
+  background-color: var(--color-secondary-title);
+  color: var(--color-white);
+}
+.categoryIcon {
+  display: flex;
+  gap: 15px;
+}
+.categoriesNav .category {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-secondary-light200);
+  display: flex;
+  flex-direction: column;
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 9;
+  transition: var(--transition);
+  clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.categoriesNav .category.active {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+.categoriesNav .category::-webkit-scrollbar {
+  display: none;
+}
+
+.category a {
+  color: var(--color-secondary-title);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--color-secondary-light200);
+}
+.category a:hover {
+  color: var(--color-primary);
+}
+.categoriesNav .category li:last-child a {
+  border: none;
+}
+.category a svg {
+  width: 16px;
+}
 
 /* Hero Banner */
 .heroBanner .swiper {
