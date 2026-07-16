@@ -9,7 +9,7 @@ const categoryList = [
   "beauty",
   "groceries",
   "laptops",
-  "womens-jewellery",
+  "kitchen-accessories",
 ];
 
 export const useCategoriesProducts = () => {

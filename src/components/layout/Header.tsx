@@ -1,3 +1,4 @@
+import { AllCategories } from "../common/AllCategories";
 import { CartWishlist } from "../common/CartWishlist";
 import { Logo } from "../common/Logo";
 import { Navbar } from "../common/Navbar";
@@ -18,6 +19,7 @@ export const Header = () => {
       <nav className="navbar">
         <div className="container">
           <div className="row">
+            <AllCategories />
             <Navbar />
           </div>
         </div>
