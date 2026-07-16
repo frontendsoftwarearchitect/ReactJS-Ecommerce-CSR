@@ -332,3 +332,232 @@
 .bestSellingWrap .sellBgBox li:hover {
   background-size: 110%;
 }
+
+/* Products Card */
+
+/* .productCardWrap .row {
+  gap: 25px;
+} */
+
+.productsWrapper {
+  margin-bottom: 50px;
+}
+.cardTitleWrap h2 {
+  text-transform: capitalize;
+}
+.productCard {
+  display: flex;
+  flex-direction: column;
+  /*width: 100%;
+   width: calc((100% - (3 * 25px)) / 4); */
+  border: 1px solid var(--color-secondary-light200);
+  border-radius: 10px;
+  padding: 20px;
+}
+.productCard h3 {
+  font-size: var(--font-size-lg);
+  margin-bottom: 5px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+}
+.productCard p {
+  font-size: var(--font-size-sm);
+}
+.productCard .description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.cardImage,
+.cardPrice {
+  margin-bottom: 20px;
+}
+.cardPrice {
+  font-weight: 600;
+}
+
+.productCardWrap .swiper {
+  /* width: 100%;
+  height: 100%; */
+  padding: 0 15px;
+}
+
+.productCardWrap .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Product Details */
+
+.productDetailsWrap {
+  padding: 50px 0;
+}
+.productDetailsWrap .row {
+  align-items: self-start;
+}
+
+.productGallery {
+  position: relative;
+  border: 1px solid var(--color-secondary-light200);
+  padding: 30px;
+  border-radius: 20px;
+  height: 100%;
+}
+
+.largeImage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+.thumbImage {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.thumbImage img {
+  border: 1px solid var(--color-secondary-light200);
+  width: 50px;
+}
+.thumbImage img.active-thumb {
+  border: 1px solid var(--color-primary);
+}
+
+.productDetailsInfo .titleBox {
+  margin-bottom: 20px;
+}
+.productDetailsInfo .brandInStockRate {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--color-secondary-light200);
+  padding-bottom: 10px;
+}
+.brandInStockRate .rating {
+  display: flex;
+  gap: 10px;
+  font-weight: 600;
+}
+.rating svg {
+  color: var(--color-primary);
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.stars-wrapper {
+  display: flex;
+  align-items: center;
+}
+.lucide-star {
+  width: 20px;
+  height: 20px;
+}
+.icon-full {
+  color: var(--color-primary);
+}
+.icon-half {
+  color: var(--color-primary);
+}
+.icon-empty {
+  color: var(--color-secondary-light200);
+  fill: transparent;
+}
+
+.productDetailsInfo {
+  position: relative;
+  border: 1px solid var(--color-secondary-light200);
+  padding: 30px;
+  border-radius: 20px;
+}
+.rating-text {
+  font-weight: 600;
+}
+.discountPrice {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+.discountPrice .discount {
+  background-color: var(--color-danger);
+  color: var(--color-white);
+  padding: 2px 15px;
+  border-radius: 10px;
+  font-size: var(--font-size-base);
+  font-weight: 500;
+}
+.discountPrice .price {
+  color: var(--color-secondary-title);
+  padding: 2px 0;
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+}
+
+.productDetailsInfo .description {
+  font-size: var(--font-size-lg);
+  margin-bottom: 30px;
+}
+
+.reletedInfo {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  margin-bottom: 30px;
+  gap: 50px;
+}
+.reletedInfo .infoBox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  text-transform: capitalize;
+}
+.reletedInfo .infoBox p {
+  margin: 0px;
+  font-weight: 500;
+}
+.reletedInfo .infoBox .icon {
+  padding: 10px;
+  border: 1px solid var(--color-primary);
+  border-radius: 100%;
+}
+.reletedInfo .infoBox svg {
+  color: var(--color-primary);
+}
+
+.productDimensions {
+  background-color: var(--color-secondary-light100);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.productDimensions .title {
+  font-size: var(--font-size-base);
+  font-weight: 500;
+}
+.productDimensions ul {
+  display: block;
+}
+.productDimensions ul li {
+  width: 33.33%;
+  display: inline-block;
+}
+.productDimensions ul li .heading {
+  font-size: var(--font-size-base);
+  font-weight: 500;
+  width: 65px;
+  display: inline-block;
+}

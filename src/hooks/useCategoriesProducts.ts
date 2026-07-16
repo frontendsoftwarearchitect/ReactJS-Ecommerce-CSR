@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
-import { useAppDispatch, useAppSelector } from "../store/hookStore";
 import { fetchCategoryProducts } from "../store/features/productsSlice";
+import { useAppDispatch, useAppSelector } from "../store/hookStore";
 
 const categoryList = [
   "smartphones",
