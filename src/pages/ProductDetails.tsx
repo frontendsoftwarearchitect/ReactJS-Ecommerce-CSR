@@ -5,18 +5,22 @@ import {
   LuShoppingCart,
   LuTruck,
   LuRefreshCw,
+  LuCheck,
 } from "react-icons/lu";
 import { useParams } from "react-router";
 import { useProductDetails } from "../hooks/useProductDetails";
+
 import { fetchProductDetails } from "../store/features/productsSlice";
 import { ProductsWrapper } from "../components/products/ProductsWrapper";
-
+import { ProductDetailsLoading } from "../loading/ProductDetailsLoading";
 import { ProductCardLoading } from "../loading/ProductCardLoading";
+import { useCart } from "../hooks/useCart";
 import { useAppDispatch } from "../store/hookStore";
+import { RatingStars } from "../components/products/RatingStars";
 
 export const ProductDetails = () => {
   const { id } = useParams();
-
+  const { cartItems, addToCart } = useCart();
   const dispatch = useAppDispatch();
   const {
     product,
@@ -35,7 +39,7 @@ export const ProductDetails = () => {
     setActiveImage(product.images[0]);
   }
 
-  if (productLoading) return <p>Loading ...</p>;
+  if (productLoading) return <ProductDetailsLoading />;
   if (productError)
     return (
       <p>
@@ -46,6 +50,12 @@ export const ProductDetails = () => {
       </p>
     );
   if (!product) return <p>Product Not Found!</p>;
+
+  const isInCart = cartItems.some((index) => index.id === product.id);
+
+  const handleAddToCart = () => {
+    addToCart(product);
+  };
 
   const {
     title,
@@ -91,7 +101,9 @@ export const ProductDetails = () => {
               <div className="productDetailsInfo">
                 <div className="titleBox">
                   <h2>{title}</h2>
-                  <div className="brandInStockRate">{rating}</div>
+                  <div className="brandInStockRate">
+                    <RatingStars rating={rating} />
+                  </div>
                 </div>
                 <div className="discountPrice">
                   <span className="discount">
@@ -156,9 +168,19 @@ export const ProductDetails = () => {
                   </div>
 
                   <div className="addCartButton">
-                    <button>
-                      <LuShoppingCart /> Add To Cart
-                    </button>
+                    {isInCart ? (
+                      <>
+                        <button disabled>
+                          <LuCheck /> Added to cart
+                        </button>
+                      </>
+                    ) : (
+                      <>
+                        <button onClick={handleAddToCart}>
+                          <LuShoppingCart /> Add To Cart
+                        </button>
+                      </>
+                    )}
                   </div>
                 </div>
               </div>

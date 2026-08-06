@@ -561,3 +561,171 @@
   width: 65px;
   display: inline-block;
 }
+
+/* All CategoryList  */
+.innerWrapper {
+  padding: 50px 0;
+}
+
+.innerCategoryList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.innerCategoryList .productCard {
+  width: calc((100% - (3 * 30px)) / 4);
+}
+
+/* Shopping Cart */
+
+.cartWrapper {
+  background-color: #fdfdfd;
+  padding: 50px;
+  border-radius: 15px;
+}
+
+.cartTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cartProductsList {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+.cartItemWrap {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  border: 1px solid var(--color-secondary-light100);
+  gap: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+}
+.cartItemWrap .thumbnail {
+  width: 250px;
+}
+
+.cartItemWrap .infoBox {
+  display: flex;
+  gap: 150px;
+  align-items: center;
+}
+.infoBox .cartPrice {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+}
+.infoBox .quantityAction {
+  display: flex;
+  align-items: center;
+}
+.infoBox .actionButton {
+  padding: 10px 15px;
+  border: 1px solid var(--color-secondary-light200);
+  cursor: pointer;
+}
+.infoBox .actionQuantity {
+  padding: 8px 0;
+  font-weight: bold;
+  width: 70px;
+  text-align: center;
+  background-color: var(--color-secondary-light200);
+}
+.infoBox .cartRemove {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-danger);
+  font-weight: 500;
+  cursor: pointer;
+}
+.infoBox .cartRemove:hover {
+  color: var(--color-success);
+}
+.cartRemove svg {
+  width: 24px;
+  height: 24px;
+}
+
+.cartProductsTotal {
+  display: flex;
+  gap: 30px;
+  justify-content: end;
+  align-items: center;
+  font-size: var(--font-size-lg);
+  font-weight: bold;
+}
+.cartProductsTotal .totalPrice {
+  color: var(--color-success);
+}
+
+/* Loading skeleton */
+.skeleton.skeBig {
+  width: 100%;
+  height: 20px;
+  margin-bottom: 20px;
+}
+.skeleton.skeSmall {
+  width: 75%;
+  height: 20px;
+  margin-bottom: 20px;
+}
+.skebtn {
+  width: 100%;
+  height: 50px;
+}
+.skeleton.skecircle {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+}
+
+.skeleton {
+  background-color: #e9e9e9;
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.5),
+    rgba(255, 255, 255, 0)
+  );
+  background-size: 40px 100%;
+  background-repeat: no-repeat;
+  background-position: left -40px top 0;
+  animation: shine 1s ease infinite;
+  border-radius: 10px;
+}
+@keyframes shine {
+  to {
+    background-position: right -40px top 0;
+  }
+}
+
+/* Product Details Loading skeleton */
+.skeletonListBox {
+  display: flex;
+}
+.skeletonListBox li {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding-right: 20px;
+}
+.largeImage.skeleton {
+  height: 300px;
+}
+.skedetailsAction {
+  display: flex;
+  gap: 30px;
+}
+
+/* ProductCard  */
+.productCard .skeimg {
+  width: 100%;
+  height: 250px;
+  margin-bottom: 20px;
+}
