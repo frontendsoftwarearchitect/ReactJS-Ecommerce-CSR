@@ -4,6 +4,7 @@ import categoryProductsReducer from "./features/categoryProductsSlice";
 import categoriesReducer from "./features/categoriesSlice";
 import cartReducer from "./features/cartSlice";
 import wishlistReducer from "./features/wishlistSlice";
+import searchProductsReducer from "./features/searchProductsSlice";
 
 export const store = configureStore({
   reducer: {
@@ -12,6 +13,7 @@ export const store = configureStore({
     categories: categoriesReducer,
     cart: cartReducer,
     wishlist: wishlistReducer,
+    searchProducts: searchProductsReducer,
   },
 });
 
